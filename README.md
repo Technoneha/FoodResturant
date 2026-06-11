@@ -57,7 +57,8 @@ FoodResturant/
 
 ## 📸 Screenshots
 
-Add screenshots of your homepage here.
+<img width="1898" height="858" alt="image" src="https://github.com/user-attachments/assets/6c1bfd02-504d-416d-a4f9-364312e0fc89" />
+.
 
 ## 👩‍💻 Author
 
